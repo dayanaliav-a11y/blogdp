@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog educativo DP</title>
+    <style>
+        /* ====== ESTILOS GENERALES ====== */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff0f5; /* Fondo rosa muy claro */
+            color: #880e4f; /* Rosa oscuro */
+        }
+
+        header {
+            background: linear-gradient(#FF69B4); /* De rosa claro a rosa fuerte */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            background-color: #f06292; /* Rosa medio */
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Estilo base del texto */
+body {
+    font-family: 'Georgia', serif; /* Fuente elegante y legible */
+    font-size: 18px;               /* Tamaño cómodo para lectura */
+    line-height: 1.6;              /* Espaciado entre líneas */
+    color: #333;                   /* Texto gris oscuro */
+    background-color: #fafafa;     /* Fondo claro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezados */
+h1, h2, h3 {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #222;
+    margin-top: 1.2em;
+}
+
+h1 {
+    font-size: 2.2em;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #444;
+}
+
+/* Párrafos */
+p {
+    margin-bottom: 1em;
+    text-align: justify;
+}
+
+/* Citas */
+blockquote {
+    font-style: italic;
+    background: #f0f0f0;
+    border-left: 5px solid #ccc;
+    padding: 10px 20px;
+    margin: 20px 0;
+}
+
+/* Enlaces */
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #ec407a;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        article, .media-card {
+            background: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-left: 8px solid #f48fb1; /* Borde rosa decorativo */
+        }
+
+        article h2, .media-card h2 {
+            color: #ad1457; /* Rosa intenso */
+        }
+
+        article p {
+            line-height: 1.6;
+        }
+
+        /* ====== VIDEOS ====== */
+        .video-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            border: none;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        /* ====== SECCIONES ROSAS ESPECIALES ====== */
+        .rosa {
+            background-color: #fce4ec; /* Rosa claro */
+            border-left: 8px solid #ec407a; /* Rosa fuerte */
+        }
+
+        .rosa h2 {
+            color: #c2185b; /* Rosa intenso */
+        }
+
+        footer {
+            background-color: #ad1457; /* Rosa oscuro */
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+            box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+    <h1 style="color: #FFFFFF;">UNIVERSIDAD TRES CULTURAS,CHALCO. </h1>
+    <div style="text-align: center;">
+    <p>Licenciatura en pedagogia</p>
+<p>Dayana Villanueva y Perla Magallanes</p>
+<p>“Modelos de Diseño Instruccional”</p>
+</div>
+
+
+    </header>
+    <nav>
+        <a href="#tema-rosa-1">Tema 1</a>
+        <a href="#tema-rosa-2">Tema 2</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- Sección de videos -->
+        <section id="videos">
+            <div class="media-card">
+                <div class="media-card rosa">
+                
+                <h2 style="text-align: center;">LA EDUCACION A DISTANCIA.</h2>
+                <p>La educación a distancia, también conocida como e-learning o educación en línea, es una forma de enseñanza que se brinda de forma remota sin necesidad de asistencia física. Los centros educativos la imparten a través de canales disponibles gracias a las nuevas tecnologías digitales.</p>
+<div style="text-align: center;">
+    <video width="640" height="360" controls>
+    <source src="Educación a distancia y sus características.mp4" type="video/mp4">
+</video>
+</div>
+
+
+
+        </main>        
+
+
+        <!-- NUEVA SECCIÓN ROSA 1 -->
+        <section id="tema-rosa-1">
+            <div class="media-card rosa">
+<h2 style="text-align: center;">Tema 1: Historia y conceptualización de la educación a distancia.</h2>
+                <div style="text-align: center;">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.1NFxB2dgfWgcUEDAb1vF4AHaE7?cb=defcache2&defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+</div>
+                <p>La educación a distancia es una modalidad educativa asincrónica y, a menudo, síncrona, donde la enseñanza ocurre sin contacto físico constante entre profesor y alumno, mediada por tecnologías que han evolucionado desde la correspondencia (siglo XIX) hasta plataformas virtuales (siglo XXI). Se basa en la autonomía del aprendizaje, la interacción, la flexibilidad horaria y el uso de materiales multimedia para superar la separación física.</p>
+                <h2 style="text-align: center;">Evolución de la Educación a Distancia</h2>
+
+
+<p>LA EVOLUCION SE A DIVIDIDO EN CUATRO GENERACIONES PRINCIPALES:</p> 
+<p>-Primera Generación: Enseñanza por correspondencia (1840-1960): Iniciada formalmente en 1840 por Isaac Pitman en Inglaterra, utilizaba el correo postal para enviar materiales de estudio, principalmente taquigrafía.</p>
+<p>-Segunda Generación: Enseñanza multimedia (1960-1980): Introdujo materiales impresos apoyados por medios audiovisuales como radio, televisión, casetes y videos.</p>
+<p>-Tercera Generación: Enseñanza telemática (1980-1990): Combinó la informática con las telecomunicaciones, utilizando computadoras, CD-ROMs y conferencias telefónicas para permitir mayor interacción.</p>
+<p>-Cuarta Generación: E-learning y formación por Internet (1990-presente): Basada en la red, incluye plataformas de gestión de aprendizaje (LMS) como Moodle, foros, correos electrónicos y más. Recientemente, el uso de inteligencia artificial, metaversos y dispositivos móviles (m-learning). </p>
+
+<p>CONCEPTOS CLLAVE:</p>
+<p>•Separación: La característica fundamental es que docentes y alumnos no comparten el mismo espacio físico ni, a menudo, el mismo tiempo.</p>
+<p>•Mediación Tecnológica: Uso de medios impresos, radio, TV o Internet para entregar el material educativo.</p>
+<p>•Autonomía del Aprendizaje: El estudiante gestiona su propio ritmo y tiempo de estudio.</p>
+<p>•Educación en línea/virtual: Versión moderna que utiliza el internet y, a menudo, funciona de manera asincrónica, sin necesidad de coincidir en horarios.</p>
+<p>•B-learning (Blended Learning): Modelo mixto que combina la educación presencial con componentes en línea.</p> 
+
+<p>En Latinoamérica y México, esta modalidad tuvo un fuerte impulso en los años 70, evolucionando desde la enseñanza por correspondencia hacia modelos universitarios abiertos, como los de la UNAM, la Universidad de Guadalajara y la Universidad Veracruzana.</p>
+                <div style="text-align: center;">
+    <img src="https://www.gaceta.unam.mx/wp-content/uploads/2022/10/221006-Com6-des-f1-educacion-en-linea-y-sus-posibilidades-750x430.jpg">
+
+</div>
+        </section>
+
+        <!-- NUEVA SECCIÓN ROSA 2 -->
+        <section id="tema-rosa-2">
+            <div class="media-card rosa">
+                
+               <h2 style="text-align: center;">Tema 2: Modelos de la educación a distancia a nivel internacional y nacional.</h2>
+<div style="text-align: center;">
+    <img src="https://t3.ftcdn.net/jpg/07/85/48/20/360_F_785482066_2gIYXSjZa8iqRWW3o9XqzmjhsbZhcEwA.jpg">
+</div>
+                
+
+                <p>Los modelos de educación a distancia (EaD) a nivel internacional y nacional han evolucionado desde la correspondencia tradicional hacia la virtualidad (E-learning 4.0), enfocándose en la flexibilidad, la tecnología (plataformas como Moodle o Zoom) y la autogestión del aprendizaje.</p>
+                <p>A nivel internacional, predominan modelos híbridos y de alta tecnología, mientras que en México se consolidan enfoques mixtos y virtuales (SEP, UNAM, UnADM) enfocados en la educación 4.0.</p> 
+<h2 style="text-align: center;">Nivel internacional</h2>
+
+<p>SE CLASIFICAN EN GENERACIONES: </p>
+<p>1) Correspondencia</p>
+    <p>2) Multimedia (audio/video)</p>
+    <p>3) Teleaprendizaje (teleconferencias)</p>
+    <p>4) Campus Virtual (Internet/TIC) </p>
+    <p>5) Inteligencia Artificial/Móvil.</p>
+<p>ENFOQUES PRINCIPALES:</p>
+<p> · Universidades Abiertas: Instituciones diseñadas exclusivamente para EaD (ej. Open University, UK).</p>
+<p> · Aprendizaje en Línea/E-learning: Basado en plataformas LMS, foros, blogs y contenido multimedia interactivo.</p>
+<p> · Modelo Híbrido (Blended Learning): Combina sesiones presenciales con actividades virtuales.
+ <p>· Educación Remota de Emergencia: Implementada por la UNESCO durante crisis, enfocada en la continuidad.</p>
+<p>CARACTERISTICAS CLAVE:</p>
+<p> Alta interacción, uso intensivo de TIC, personalización del aprendizaje, accesibilidad global y desarrollo de competencias digitales.</p>
+
+<h2 style="text-align: center;">Nivel nacional</h2>
+<p>·Modelo Mixto (Bimodal): La SEP impulsa la combinación de la presencialidad y la virtualidad para fortalecer la enseñanza, buscando la flexibilidad del alumno.</p>
+<p>·Educación Virtual (Online): Utiliza aulas virtuales (como las de la UNAM, UnADM o el TecNM) donde el estudiante es el centro, apoyado por tutores y asesores, con herramientas como Zoom o Moodle.</p>
+<p>EVOLUCION HISTORICA: </p>
+<p>Inició con la enseñanza por correspondencia (ej. Instituto Federal de Capacitación para el Magisterio en 1945) para profesionalizar docentes, evolucionando hacia la educación abierta y hoy, hacia la educación 4.0.</p>
+<p>DESAFIOS: </p>
+<p>Persisten barreras como la falta de conectividad y recursos económicos, aunque el modelo permite trabajar y estudiar simultáneamente.</p>
+<div style="text-align: center;">
+    <img src="https://i.pinimg.com/originals/6d/24/3e/6d243ef7f820ee661194feb8b108657e.jpg">
+
+            </div>
+        </section>
+<section>
+<div style="text-align: center;">
+    <video width="640" height="360" controls>
+    <source src="Educate1.mp4" type="video/mp4">
+</video>
+</div>
+        </section>
+
+
+        <!-- Sección de contacto -->
+        <section id="contacto">
+            <div class="media-card">
+                <h2>Contacto</h2>
+                <p>Escríbenos a: <strong>d.lazaro.v067@edu.utc.mx</strong></p>
+                <p>Escríbenos a: <strong>P.jimenez.m827.edu.utc.mx</strong></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Blog educativo DP - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
